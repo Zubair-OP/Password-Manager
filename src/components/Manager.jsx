@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { toast } from 'react-toastify';
 
 const Manager = () => {
     const [editidx, setEditidx] = useState(null)
@@ -20,6 +21,16 @@ const Manager = () => {
         setPasswordArray(updatedArray)
         localStorage.setItem("passwordArray", JSON.stringify(updatedArray))
         setform({ site: "", username: "", password: "" })
+        toast('Password saved!', {
+            position: "top-right",
+            autoClose: 5000,
+            hideProgressBar: false,
+            closeOnClick: true,
+            pauseOnHover: true,
+            draggable: true,
+            progress: undefined,
+            theme: "dark",
+        });
     }
 
     const copytext = (text) =>{
@@ -36,6 +47,16 @@ const Manager = () => {
         updatedArray.splice(index,1)
         setPasswordArray(updatedArray)
         localStorage.setItem("passwordArray", JSON.stringify(updatedArray))
+        toast('Password deleted!', {
+            position: "top-right",
+            autoClose: 5000,
+            hideProgressBar: false,
+            closeOnClick: true,
+            pauseOnHover: true,
+            draggable: true,
+            progress: undefined,
+            theme: "dark",
+        });
     }
 
     return (
