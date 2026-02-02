@@ -1,12 +1,83 @@
-# React + Vite
+# 🔐 Password Manager (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and secure frontend Password Manager built with React that allows users to store, view, and manage their credentials efficiently using browser localStorage.
 
-Currently, two official plugins are available:
+This project focuses on React fundamentals, state management, and localStorage usage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ➕ Add new credentials (Website, Username, Password)
+- 👁️ Show / Hide passwords
+- 💾 Persistent storage using localStorage
+- 🗑️ Delete saved passwords
+- ⚡ Instant updates with React state
+- 🧠 Beginner-friendly clean logic
+
+---
+
+## 🛠️ Tech Stack
+
+- *React.js*
+- *JavaScript (ES6+)*
+- *HTML5*
+- *CSS3*
+- *localStorage API*
+
+---
+
+## 📂 Project Structure
+
+Password-Manager/
+│
+├── src/
+│ ├── components/
+│ ├── App.jsx
+│ ├── index.js
+│
+├── public/
+├── package.json
+└── README.md
+
+
+
+---
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally:
+
+bash
+# Clone the repository
+git clone https://github.com/Zubair-OP/Password-Manager.git
+
+# Navigate into the project folder
+cd Password-Manager
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm start
+
+
+🧠 Learning Outcomes
+
+React useState & useEffect
+Handling forms in React
+Working with browser localStorage
+CRUD operations in frontend
+Component-based architecture
+
+
+🤝 Contributing
+
+Contributions, issues, and feature requests are welcome.
+Feel free to fork this repository and submit a pull request.
+
+👤 Author
+
+M Zubair
+📌 Frontend / Web Developer
+🔗 GitHub: Zubair-OP
